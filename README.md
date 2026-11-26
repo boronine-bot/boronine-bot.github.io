@@ -2,4 +2,4 @@
 
 Live build of one pull request against hsluv/hsluv at a time.
 
-Currently serving: **PR #106** — picker labels.
+Currently serving: **PR #112** — third-party labels on the implementations table.
