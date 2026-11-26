@@ -1,5 +1,5 @@
 # HSLuv pull request previews
 
-Static builds of pull requests against hsluv/hsluv.
+Live build of one pull request against hsluv/hsluv at a time.
 
-- [pr106](./pr106/) — picker labels and Copy hex button
+Currently serving: **PR #106** — picker labels and Copy hex button.
